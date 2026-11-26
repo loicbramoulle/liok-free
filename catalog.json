@@ -33,8 +33,6 @@
     {"id": "clean_scan", "name": "Smart Mesh Cleanup", "free": false, "icon": "MOD_DECIM",
      "tagline": "Scans and AI meshes to a clean, light asset in one click"},
     {"id": "realtime_fx", "name": "Realtime FX", "free": false, "icon": "PARTICLES",
-     "tagline": "Realtime particle FX. No baking"},
-    {"id": "brushify", "name": "Brushify", "free": false, "icon": "BRUSHES_ALL",
-     "tagline": "A Photoshop-style brush workflow in Blender"}
+     "tagline": "Realtime particle FX. No baking"}
   ]
 }
